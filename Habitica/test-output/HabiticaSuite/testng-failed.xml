@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [HabiticaSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="IntegrationTests(failed)">
+    <classes>
+      <class name="com.Habitica.IntegrationTc.ChallengeTest">
+        <methods>
+          <include name="AddTaskTest"/>
+          <include name="AddaToDo"/>
+          <include name="configAM"/>
+          <include name="AddChallangeTest"/>
+          <include name="configBeforesuit"/>
+          <include name="configBM"/>
+          <include name="configBeforeclass"/>
+          <include name="configAC"/>
+          <include name="configAS"/>
+          <include name="AddToDo"/>
+        </methods>
+      </class> <!-- com.Habitica.IntegrationTc.ChallengeTest -->
+    </classes>
+  </test> <!-- IntegrationTests(failed) -->
+</suite> <!-- Failed suite [HabiticaSuite] -->

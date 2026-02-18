@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="otherSmokecases.GroupLinkTest"/>
+      <class name="otherSmokecases.ShopsMajorTabTest"/>
+      <class name="otherSmokecases.TaskLinkTest"/>
+      <class name="otherSmokecases.HelpTabTest"/>
+      <class name="com.Habitica.IntegrationTc.ChallengeTest"/>
+      <class name="otherSmokecases.PartyTabTest"/>
+      <class name="otherSmokecases.InventoryMajorTabTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
