@@ -5,12 +5,11 @@
     <classes>
       <class name="com.Habitica.IntegrationTc.ChallengeTest">
         <methods>
-          <include name="AddTaskTest"/>
           <include name="AddaToDo"/>
-          <include name="configAM"/>
-          <include name="AddChallangeTest"/>
-          <include name="configBeforesuit"/>
+          <include name="AddTaskTest"/>
+          <include name="logout"/>
           <include name="configBM"/>
+          <include name="configBeforesuit"/>
           <include name="configBeforeclass"/>
           <include name="configAC"/>
           <include name="configAS"/>
